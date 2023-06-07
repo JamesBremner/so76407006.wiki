@@ -11,6 +11,11 @@ When pacman ( package manager ) reports "there is nothing to do" run it once mor
 Ensure the compiler is in the path.
 
 Install VSCODE
+
+Fetch the latest code from the repo
+
 Start VSCODE
+
 Open the folder containing the cloned repository
+
 Start the build ( F9 key )
